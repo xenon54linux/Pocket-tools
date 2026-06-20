@@ -1,0 +1,58 @@
+project:
+  name: fileExploler
+  version: 1.20.1
+
+
+
+
+variables:
+  set: main
+  get: bet
+
+
+
+
+
+
+factory:
+  root: $(set)
+  #This will location for folder generation , hare will some stander keywords like Main, Home and other locations
+
+
+  sub-brunch: 10 # This is limit for sun directory now it is 10, it will take  int or N0_Limit.
+  #Hare default will No_Limit
+
+
+
+
+
+
+directories:
+  src:
+    files:
+      - main.cpp
+      - engine.cpp
+
+
+
+    private:
+      files:
+        - hidden.cpp
+
+  assets:
+    textures:
+      - grass.png
+      - sky.png
+
+    audio:
+      - music.mp3
+  game:
+    - gole
+  gold:
+
+  gemmy:
+
+
+
+
+

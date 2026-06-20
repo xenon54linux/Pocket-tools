@@ -1,0 +1,11 @@
+{
+  "name": "pocket-tools",
+  "version": "1.0.0",
+
+  "dependencies": [
+    "yaml-cpp",
+    "cli11",
+    "catch2"
+  ]
+
+}
